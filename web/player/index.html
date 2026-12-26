@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff9f1">
+<title>ANGIDAY · Hôm nay ăn gì?</title>
+<link rel="icon" href="/assets/fox.webp">
+<link rel="stylesheet" href="/common/styles.css">
+<link rel="stylesheet" href="/player/menu.css">
+<script type="module" src="/player/app.mjs"></script>
+</head>
+<body>
+<header><div class="bar">
+<a href="#home" class="brand"><img src="/assets/fox.webp" alt="">ANGIDAY</a>
+<nav id="nav" aria-label="Điều hướng chính">
+<button data-tab="home"><svg viewBox="0 0 24 24"><path d="M2 10 12 2l10 8v10a1 1 0 0 1-1 1h-6v-7H9v7H3a1 1 0 0 1-1-1z"/></svg>Ăn gì đây?</button>
+<button data-tab="map"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Quán gần bạn</button>
+<button data-tab="deals"><svg viewBox="0 0 24 24"><path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6zM10 15l4-6M9 9h.3M15 15h.3"/></svg>Săn deal</button>
+<button data-tab="club"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 6 0 0 1 6-5h2a6 6 0 0 1 6 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg>Ăn cùng hội</button>
+<button data-tab="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 22v-2a8 6 0 0 1 16 0v2z"/></svg>Của tôi</button>
+</nav>
+<div class="actions">
+<button class="circle" id="help" aria-label="Hướng dẫn chơi">?</button>
+<button class="circle" id="audio" aria-label="Âm thanh và chuyển động"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9z"/><path id="sound-off" d="m17 10 5 5m0-5-5 5"/><path id="sound-on" d="M17 8q4 4 0 8m3-11q6 7 0 14"/></svg></button>
+<button id="join" class="quiet">Vào phòng</button>
+</div></div></header>
+<main>
+<div id="message" role="alert"></div>
+<section id="home"><p>Đang chuẩn bị thực đơn…</p></section>
+<section id="room" hidden></section>
+<footer>ANGIDAY · Hình ảnh và giá chỉ để tham khảo. Nếu cần kiêng hoặc có dị ứng, hãy hỏi trực tiếp nơi chế biến.</footer>
+</main>
+<dialog id="popup" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.env
+.env.*
+.local/
+node_modules/
+coverage/
+*.log
+*.pem
+*.key
+.DS_Store
+*.agd
+*.sqlite*
+*.vault
+*.tmp
+sqlite.initialized

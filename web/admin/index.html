@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANGIDAY · Quản trị cục bộ</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/common/styles.css">
+  <script type="module" src="/admin/app.mjs"></script>
+</head>
+<body>
+<header><div class="bar"><span class="brand">🦊 ANGIDAY</span>Quản trị cục bộ</div></header>
+<main class="admin">
+  <h1>Trung tâm quản trị</h1>
+  <div id="message" role="alert"></div>
+  <p>Mở khóa trong Terminal bằng mật khẩu và ứng dụng xác thực. Nhập mã phiên do máy chủ cấp bên dưới.</p>
+  <form id="login" method="post">
+    <label>Mã dùng một lần trong cửa sổ khởi động
+      <input type="password" name="key" maxlength="43" required autocomplete="off">
+    </label>
+    <button class="primary">Mở quản trị</button>
+  </form>
+  <section id="board" hidden class="stack">
+    <div class="intro"><h2>Điều hành ANGIDAY</h2><div class="actions"><button class="quiet" id="refresh">Làm mới</button><button id="logout" type="button" class="text-btn">Đăng xuất</button></div></div>
+    <div id="tabs" class="actions"></div><div id="work" class="stack"></div>
+  </section>
+  <form id="editor" hidden>
+    <p id="version"></p>
+    <label>Số hiệp chính của Đại chiến<input type="number" name="rounds" required></label>
+    <label>Số giây mỗi hiệp<input type="number" name="seconds" required></label>
+    <label>Số người tối đa, trừ phòng cặp đôi<input type="number" name="maxPlayers" required></label>
+    <div class="actions">
+      <button class="primary">Áp dụng cho phòng mới</button>
+      <button id="undo" type="button" class="quiet">Hoàn tác</button>
+
+    </div>
+  </form>
+  <footer>Luật và dữ liệu được lưu trên máy chủ. Mỗi lần khởi động chỉ cấp một mã. Phiên Admin hết hạn sau 15 phút.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "angiday",
+  "version": "0.4.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "start": "node server/main.mjs",
+    "admin": "node server/main.mjs --admin",
+    "check": "node scripts/check-structure.mjs",
+    "test": "node scripts/check-structure.mjs && node --test",
+    "monitor": "node server/main.mjs --monitor",
+    "backup": "node scripts/archive.mjs backup",
+    "restore": "node scripts/archive.mjs restore"
+  }
+}
